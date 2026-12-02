@@ -16,7 +16,7 @@ On first launch the app opens **Chat**; other routes redirect **`/`**, **`/modes
 
 ## Requirements
 
-- [Bun](https://bun.sh/) **1.2+** per `package.json` `engines`; `packageManager` pins **1.3.14** for reproducible installs
+- [Bun](https://bun.sh/) **1.2+** per `package.json` `engines`; `packageManager` pins **1.4.5** for reproducible installs
 - **Node.js 24+** — declared in `package.json` `engines` for tooling compatibility (many editors and plugins expect Node); day-to-day commands use Bun
 - [Rust](https://rustup.rs/) **stable** + **Xcode Command Line Tools** (macOS) or a normal C++ toolchain for Tauri
 - **LLVM with libclang** on the machine that **compiles** the Rust crate (bindgen for `llama-cpp-sys-4`). macOS usually has this with Xcode CLT; Windows often needs a separate [LLVM](https://github.com/llvm/llvm-project/releases) install—use `bun run dev:windows` after installing LLVM, or set `LIBCLANG_PATH` yourself
@@ -25,7 +25,7 @@ On first launch the app opens **Chat**; other routes redirect **`/`**, **`/modes
 
 ### Dependency policy
 
-Direct dependencies are kept on **latest stable within the current major** (Bun **1.3.14**, Tauri **2.11.5** / CLI **2.11.4**, React **19**, Vite **7**, etc.). Major bumps deferred until a dedicated migration: **ESLint 10**, **TypeScript 6**, **Tailwind CSS 4**, **Vite 8** / **Vitest 4+**.
+Direct dependencies are kept on **latest stable within the current major** (Bun **1.4.5**, Tauri **2.13** / CLI **2.13**, React **19.3**, Vite **7**, etc.). Major bumps deferred until a dedicated migration: **ESLint 10**, **TypeScript 6**, **Tailwind CSS 4**, **Vite 8** / **Vitest 4+**. **`llama-cpp-4` stays on 0.7.0** (crates.io also publishes 0.12.0); catalog templates and the vendored llama.cpp revision move with that crate only in a dedicated pass.
 
 ## Quick start
 
